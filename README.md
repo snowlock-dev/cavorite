@@ -9,11 +9,25 @@ A simple minecraft mod adding a all new metal: Cavorite!
 I built cavorite as a simple introduction to minecraft mod making. Currently the mod is in a unfinished state.
 
 Cavorite is currently only for: 
- * Minecraft 21.1.2
+ * Minecraft 26.1.2
  * Fabric 1.19.2
-
+(with future plans to support more minecraft and fabric versions)
 
 Ore texture adapted from 1.17's iron ore texture (snapshot 21w08a)
+
+## Building
+
+Simply run:
+
+```bash
+./gradlew runDatagen
+./gradlew build
+```
+
+To remove old builds: 
+```bash
+./gradlew clean
+```
 
 ## To-do
 
@@ -25,4 +39,4 @@ Ore texture adapted from 1.17's iron ore texture (snapshot 21w08a)
 
 ## Licensing
 
-Licensed under [CC0-1.0](LICENSE)
+Licensed under [GNU GPL-3.0](LICENSE)
