@@ -15,6 +15,8 @@ Cavorite is currently only for:
 
 Ore texture adapted from 1.17's iron ore texture (snapshot 21w08a)
 
+![Version 0.3 Screenshot](screenshots/v0.3-screenshot.png)
+
 ## Building
 
 Simply run:
