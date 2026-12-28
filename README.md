@@ -30,6 +30,11 @@ To remove old builds:
 ```bash
 ./gradlew clean
 ```
+## Learning Resources
+
+- [Fabric Documentation](https://docs.fabricmc.net/develop/)
+- [Decompiled Minecraft Source Viewer](https://mcsrc.dev)
+- [Kaupenjoe's Fabric Modding Course (Youtube)](https://www.youtube.com/playlist?list=PLKGarocXCE1H4l8g3c_KoRMsFzBsVjjAx)
 
 ## To-do
 

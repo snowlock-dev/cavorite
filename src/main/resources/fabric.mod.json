@@ -11,7 +11,7 @@
 		"homepage": "https://modrinth.com/user/snowlock",
 		"sources": "https://github.com/snowlock-dev/cavorite"
 	},
-	"license": "CC0-1.0",
+	"license": "GPL-3.0-only",
 	"icon": "assets/cavorite/icon.png",
 	"environment": "*",
 	"entrypoints": {
