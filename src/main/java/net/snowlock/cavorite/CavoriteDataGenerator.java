@@ -7,6 +7,7 @@ import net.snowlock.cavorite.datagen.ModBlockLootTableProvider;
 import net.snowlock.cavorite.datagen.ModBlockTagsProvider;
 import net.snowlock.cavorite.datagen.ModRecipeProvider;
 import net.snowlock.cavorite.datagen.ModItemTagsProvider;
+import net.snowlock.cavorite.datagen.ModEquipmentAssetProvider;
 
 
 public class CavoriteDataGenerator implements DataGeneratorEntrypoint {
@@ -19,5 +20,6 @@ public class CavoriteDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
 		pack.addProvider(ModItemTagsProvider::new);
+		pack.addProvider(ModEquipmentAssetProvider::new);
 	}
 }

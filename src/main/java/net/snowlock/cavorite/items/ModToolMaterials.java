@@ -1,4 +1,4 @@
-package net.snowlock.cavorite.item;
+package net.snowlock.cavorite.items;
 
 import net.snowlock.cavorite.tags.ModTags;
 import net.minecraft.world.item.ToolMaterial;

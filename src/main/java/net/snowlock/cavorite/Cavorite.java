@@ -1,5 +1,5 @@
 package net.snowlock.cavorite;
-import net.snowlock.cavorite.item.ModItems;
+import net.snowlock.cavorite.items.ModItems;
 import net.snowlock.cavorite.block.ModBlocks;
 
 import net.fabricmc.api.ModInitializer;

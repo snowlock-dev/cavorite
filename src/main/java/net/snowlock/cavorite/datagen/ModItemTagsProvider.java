@@ -2,7 +2,7 @@ package net.snowlock.cavorite.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
-import net.snowlock.cavorite.item.ModItems;
+import net.snowlock.cavorite.items.ModItems;
 import net.snowlock.cavorite.tags.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.ItemTags;
@@ -23,5 +23,10 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         valueLookupBuilder(ItemTags.SHOVELS).add(ModItems.CAVORITE_SHOVEL);
         valueLookupBuilder(ItemTags.AXES).add(ModItems.CAVORITE_AXE);
         valueLookupBuilder(ItemTags.HOES).add(ModItems.CAVORITE_HOE);
+
+        valueLookupBuilder(ItemTags.HEAD_ARMOR).add(ModItems.CAVORITE_HELMET);
+        valueLookupBuilder(ItemTags.CHEST_ARMOR).add(ModItems.CAVORITE_CHESTPLATE);
+        valueLookupBuilder(ItemTags.LEG_ARMOR).add(ModItems.CAVORITE_LEGGINGS);
+        valueLookupBuilder(ItemTags.FOOT_ARMOR).add(ModItems.CAVORITE_BOOTS);
     }
 }

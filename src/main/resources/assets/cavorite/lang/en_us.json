@@ -9,6 +9,11 @@
     "item.cavorite.cavorite_axe": "Cavorite Axe",
     "item.cavorite.cavorite_hoe": "Cavorite Hoe",
 
+    "item.cavorite.cavorite_helmet": "Cavorite Helmet",
+    "item.cavorite.cavorite_chestplate": "Cavorite Chestplate",
+    "item.cavorite.cavorite_leggings": "Cavorite Leggings",
+    "item.cavorite.cavorite_boots": "Cavorite Boots",
+
     "block.cavorite.cavorite_block": "Cavorite Block",
     "block.cavorite.cavorite_ore": "Cavorite Ore",
     "block.cavorite.cavorite_deepslate_ore": "Deepslate Cavorite Ore",

@@ -1,4 +1,4 @@
-package net.snowlock.cavorite.item;
+package net.snowlock.cavorite.items;
 
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.snowlock.cavorite.Cavorite;
@@ -8,6 +8,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.*;
 
 import java.util.function.Function;
@@ -23,6 +24,10 @@ public class ModItems {
     public static final Item CAVORITE_AXE = registerItem("cavorite_axe", properties -> new AxeItem(ModToolMaterials.CAVORITE, 6f, -3.2f, properties));
     public static final Item CAVORITE_HOE = registerItem("cavorite_hoe", properties -> new HoeItem(ModToolMaterials.CAVORITE, 0f, -3.0f, properties));
 
+    public static final Item CAVORITE_HELMET = registerItem("cavorite_helmet", properties -> new Item(properties.humanoidArmor(ModArmorMaterials.CAVORITE_ARMOR_MATERIAL, ArmorType.HELMET)));
+    public static final Item CAVORITE_CHESTPLATE = registerItem("cavorite_chestplate", properties -> new Item(properties.humanoidArmor(ModArmorMaterials.CAVORITE_ARMOR_MATERIAL, ArmorType.CHESTPLATE)));
+    public static final Item CAVORITE_LEGGINGS = registerItem("cavorite_leggings", properties -> new Item(properties.humanoidArmor(ModArmorMaterials.CAVORITE_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
+    public static final Item CAVORITE_BOOTS = registerItem("cavorite_boots", properties -> new Item(properties.humanoidArmor(ModArmorMaterials.CAVORITE_ARMOR_MATERIAL, ArmorType.BOOTS)));
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
@@ -49,5 +54,7 @@ public class ModItems {
             output.accept(CAVORITE_SHOVEL);
             output.accept(CAVORITE_HOE);
         });
+
+        // TODO: Add armour pieces here, first find out under which tab do armour pieces go
     }
 }

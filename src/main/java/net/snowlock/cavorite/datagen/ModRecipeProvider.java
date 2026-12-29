@@ -3,7 +3,7 @@ package net.snowlock.cavorite.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.snowlock.cavorite.block.ModBlocks;
-import net.snowlock.cavorite.item.ModItems;
+import net.snowlock.cavorite.items.ModItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
