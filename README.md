@@ -41,7 +41,7 @@ To remove old builds:
 - [x] Add ore drops
 - [x] Add tools crafting recipes
 - [ ] Add ore generation
-- [ ] Add armour crafting recipes
+- [ ] Add armour (ongoing)
 - [ ] Create better screenshots
 
 ## Licensing

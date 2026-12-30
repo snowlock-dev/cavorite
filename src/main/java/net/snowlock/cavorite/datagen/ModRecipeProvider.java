@@ -12,9 +12,9 @@ import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.item.Items;
 
-
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
+
 
 public class ModRecipeProvider extends FabricRecipeProvider {
     public ModRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
@@ -99,6 +99,36 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('S', Items.STICK)
                         .unlockedBy(getHasName(ModItems.CAVORITE_INGOT), has(ModItems.CAVORITE_INGOT))
                         .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS, ModItems.CAVORITE_HELMET)
+                        .pattern("CCC")
+                        .pattern("C C")
+                        .define('C', ModItems.CAVORITE_PLATE)
+                        .unlockedBy(getHasName(ModItems.CAVORITE_PLATE), has(ModItems.CAVORITE_PLATE))
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS, ModItems.CAVORITE_CHESTPLATE)
+                        .pattern("C C")
+                        .pattern("CCC")
+                        .pattern("CCC")
+                        .define('C', ModItems.CAVORITE_PLATE)
+                        .unlockedBy(getHasName(ModItems.CAVORITE_PLATE), has(ModItems.CAVORITE_PLATE))
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS, ModItems.CAVORITE_LEGGINGS)
+                        .pattern("CCC")
+                        .pattern("C C")
+                        .pattern("C C")
+                        .define('C', ModItems.CAVORITE_PLATE)
+                        .unlockedBy(getHasName(ModItems.CAVORITE_PLATE), has(ModItems.CAVORITE_PLATE))
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS, ModItems.CAVORITE_BOOTS)
+                        .pattern("C C")
+                        .pattern("C C")
+                        .define('C', ModItems.CAVORITE_PLATE)
+                        .unlockedBy(getHasName(ModItems.CAVORITE_PLATE), has(ModItems.CAVORITE_PLATE))
                         .save(output);
 
             }
