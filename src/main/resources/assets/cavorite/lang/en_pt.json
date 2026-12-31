@@ -1,0 +1,21 @@
+{
+    "item.cavorite.raw_cavorite": "Raw Cavorite, Arr",
+    "item.cavorite.cavorite_plate": "Cavorite Plate",
+    "item.cavorite.cavorite_ingot": "Bullion o' cavorite",
+
+    "item.cavorite.cavorite_sword": "Cutlass o' cavorite",
+    "item.cavorite.cavorite_pickaxe": "Pickaxe o' cavorite",
+    "item.cavorite.cavorite_shovel": "Spade o' cavorite",
+    "item.cavorite.cavorite_axe": "Hatchet o' cavorite",
+    "item.cavorite.cavorite_hoe": "Farmin' stick o' cavorite",
+
+    "item.cavorite.cavorite_helmet": "Cavorite Helm",
+    "item.cavorite.cavorite_chestplate": "Cavorite Cuirass",
+    "item.cavorite.cavorite_leggings": "Cavorite Chausses",
+    "item.cavorite.cavorite_boots": "Cavorite Sabaton",
+
+    "block.cavorite.cavorite_block": "Cavorite Block",
+    "block.cavorite.cavorite_ore": "Cavorite Ore",
+    "block.cavorite.cavorite_deepslate_ore": "Deepslate Cavorite Ore",
+    "block.cavorite.raw_cavorite_block": "Raw Cavorite Block"
+}
